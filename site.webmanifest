@@ -1,0 +1,17 @@
+{
+  "name": "SH Enterprises",
+  "short_name": "SH Enterprises",
+  "description": "Tensile structures, fabrication and fencing by SH Enterprises in Pune, Maharashtra.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1422",
+  "theme_color": "#0b1422",
+  "icons": [
+    {
+      "src": "assets/logo/sh-final-logo.png",
+      "sizes": "200x200",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
